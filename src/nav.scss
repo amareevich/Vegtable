@@ -1,0 +1,21 @@
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 59px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: white;
+  padding: 14px;
+}
+
+.mantine-Button-root[data-view="navigation__button"] {
+  --button-bg: #54b46a;
+  --button-hover: #469a59;
+  width: 140px;
+}
+
+[data-view="navigation__button"] .mantine-Button-label {
+  color: white;
+}

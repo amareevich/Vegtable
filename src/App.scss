@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  background-color: #F3F5FA;
+  padding: 34px;
+}
+
+.mantine-Button-root[data-view="list__button"] {
+  --button-bg: #E7FAEB;
+  --button-hover: #D6F0DC;
+  width: 70%;
+}
+
+[data-view="list__button"] .mantine-Button-label {
+  color: #3B944E;
+}
+
+
+[data-view="active"] {
+  opacity: 0.5;
+}
+
+[data-view="active"]:active {
+  opacity: 1;
+}

@@ -1,0 +1,16 @@
+.bascket {
+  position: fixed;
+  width: 400px;
+  background-color: white;
+  right:4px;
+  top: 68px;
+  z-index: 99;
+  box-shadow: 0 0 4px 0;
+  padding: 8px;
+  border-radius: 12px;
+}
+.bascket__item {
+  width: 100%;
+  height: 64px;
+  align-items: center;
+}
