@@ -1,0 +1,25 @@
+.button {
+  border-radius: 8px;
+  height: auto;
+  padding: 8px 16px;
+
+  &--menu {
+    width: 140px;
+    color: white;
+    background-color: #54b46a;
+
+    &:hover {
+      background-color: #469a59;
+    }
+  }
+
+  &--add {
+    width: 70%;
+    color: #3B944E;
+    background-color: #E7FAEB;
+
+    &:hover {
+      background-color: #D6F0DC;
+    }
+  }
+}

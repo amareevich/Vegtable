@@ -1,0 +1,13 @@
+.actionIcon {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 6px;
+  background-color: #DEE2E6;
+  padding: 8px;
+  opacity: 0.5;
+  
+  &:active {
+    opacity: 1;
+  }
+}
